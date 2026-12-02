@@ -8,6 +8,16 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 [Unreleased]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.5...main
 
+### Changed
+
+-   **Escape the product name in the bundle radio option label**  
+    `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
+    `Bundle\Option::getSelectionTitlePrice()`.
+
+    Backward incompatible: the `RadioPriceRenderer` constructor has a new required `Magento\Framework\Escaper`
+    argument. Classes that extend `RadioPriceRenderer` with their own constructor must pass it to
+    `parent::__construct()`.
+
 ## [1.5.5] - 2026-11-25
 
 [1.5.5]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.4...1.5.5
