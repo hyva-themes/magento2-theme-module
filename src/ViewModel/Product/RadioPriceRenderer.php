@@ -12,6 +12,7 @@ namespace Hyva\Theme\ViewModel\Product;
 use Magento\Bundle\Block\Catalog\Product\View\Type\Bundle\Option;
 use Magento\Bundle\Model\Selection;
 use Magento\Catalog\Model\Product;
+use Magento\Framework\Escaper;
 use Magento\Framework\View\Element\Block\ArgumentInterface;
 
 class RadioPriceRenderer implements ArgumentInterface
@@ -21,10 +22,17 @@ class RadioPriceRenderer implements ArgumentInterface
      */
     private $option;
 
+    /**
+     * @var Escaper
+     */
+    private $escaper;
+
     public function __construct(
-        Option $option
+        Option $option,
+        Escaper $escaper
     ) {
         $this->option = $option;
+        $this->escaper = $escaper;
     }
 
     /**
@@ -35,7 +43,7 @@ class RadioPriceRenderer implements ArgumentInterface
     {
         return sprintf(
             '%s%s%s',
-            $selection->getName(),
+            $this->escaper->escapeHtml($selection->getName()),
             ' &nbsp; +',
             $this->option->renderPriceString($selection, false)
         );
