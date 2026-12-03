@@ -121,7 +121,7 @@ incl.,incl.
 reCAPTCHA Legal Notice,reCAPTCHA Legal Notice
 reCAPTCHA Legal Notice (Hyvä only),reCAPTCHA Legal Notice (Hyvä only)
 "Social Sharing","Social Sharing"
-"The share menu of themes that show one, for example on product pages. More share options can be registered on Hyva\Theme\Model\SocialShare\Networks in di.xml.","The share menu of themes that show one, for example on product pages. More share options can be registered on Hyva\Theme\Model\SocialShare\Networks in di.xml."
+"The share menu of themes that show one, for example on product pages.","The share menu of themes that show one, for example on product pages."
 "Enable social sharing","Enable social sharing"
 "Share options","Share options"
 "Extra share options, none are selected by default. Copy link, share via email and the share options of the device always show.","Extra share options, none are selected by default. Copy link, share via email and the share options of the device always show."

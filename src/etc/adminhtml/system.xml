@@ -272,7 +272,7 @@
             </group>
             <group id="social_share" translate="label comment" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>Social Sharing</label>
-                <comment>The share menu of themes that show one, for example on product pages. More share options can be registered on Hyva\Theme\Model\SocialShare\Networks in di.xml.</comment>
+                <comment>The share menu of themes that show one, for example on product pages.</comment>
                 <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Enable social sharing</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
