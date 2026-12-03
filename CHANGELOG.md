@@ -8,6 +8,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 [Unreleased]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.5...main
 
+### Added
+
+-   **Social sharing settings and share options**  
+    A Social Sharing group in Stores > Configuration > Hyvä Themes > General to switch the share menu on or off and
+    pick extra share options: Facebook, X, Pinterest, Bluesky, Threads and WhatsApp, none selected by default.
+    Modules register more share options on `Hyva\Theme\Model\SocialShare\Networks` in `di.xml`, with a url pattern
+    (`{url}`, `{title}` and `{image}`) and an icon from the new `Hyva_Theme::svg/social-icons.svg` sprite
+    (brand icons from Simple Icons, CC0).
+    Themes read it through the `Hyva\Theme\ViewModel\SocialShare` view model, what to share comes from a
+    `Hyva\Theme\Model\SocialShare\ShareDataInterface` object, `Hyva\Theme\ViewModel\ProductShareData` for products.
+    The share menu templates follow in the default theme.
+
 ## [1.5.5] - 2026-11-25
 
 [1.5.5]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.4...1.5.5
