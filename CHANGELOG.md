@@ -6,17 +6,31 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-[Unreleased]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.5...main
+[Unreleased]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.6...main
+
+## [1.5.6] - 2026-12-11
+
+[1.5.6]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.5.5...1.5.6
+
+### Added
+
+-   **Social sharing settings and share options**  
+    A Social Sharing group in Stores > Configuration > Hyvä Themes > General to switch the share menu on (off by
+    default) and pick extra share options: Facebook, X, Pinterest, Bluesky, Threads and WhatsApp, none selected by
+    default.
+    For more information, please refer to [merge request #737](https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/merge_requests/737).
 
 ### Changed
 
--   **Escape the product name in the bundle radio option label**  
+-   **Fixed a cross-site scripting issue in the bundle radio option label**  
     `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
-    `Bundle\Option::getSelectionTitlePrice()`.
+    `Bundle\Option::getSelectionTitlePrice()`. The `RadioPriceRenderer` constructor has a new `Magento\Framework\Escaper`
+    argument, so classes that extend it with their own constructor must pass it to `parent::__construct()`.
+    For more information, please refer to the [security changelog](https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label).
 
-    Backward incompatible: the `RadioPriceRenderer` constructor has a new required `Magento\Framework\Escaper`
-    argument. Classes that extend `RadioPriceRenderer` with their own constructor must pass it to
-    `parent::__construct()`.
+### Removed
+
+-   Nothing Removed
 
 ## [1.5.5] - 2026-11-25
 

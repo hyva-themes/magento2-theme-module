@@ -130,4 +130,47 @@
             </argument>
         </arguments>
     </type>
+    <!-- Share menu options, url placeholders {url}, {title} and {image}, icon is a symbol of Hyva_Theme::svg/social-icons.svg -->
+    <type name="Hyva\Theme\Model\SocialShare\Networks">
+        <arguments>
+            <argument name="networks" xsi:type="array">
+                <item name="facebook" xsi:type="array">
+                    <item name="label" xsi:type="string">Facebook</item>
+                    <item name="url" xsi:type="string">https://www.facebook.com/sharer/sharer.php?u={url}</item>
+                    <item name="icon" xsi:type="string">facebook</item>
+                    <item name="sortOrder" xsi:type="number">10</item>
+                </item>
+                <item name="x" xsi:type="array">
+                    <item name="label" xsi:type="string">X</item>
+                    <item name="url" xsi:type="string">https://x.com/intent/post?url={url}&amp;text={title}</item>
+                    <item name="icon" xsi:type="string">x</item>
+                    <item name="sortOrder" xsi:type="number">20</item>
+                </item>
+                <item name="pinterest" xsi:type="array">
+                    <item name="label" xsi:type="string">Pinterest</item>
+                    <item name="url" xsi:type="string">https://www.pinterest.com/pin/create/button/?url={url}&amp;media={image}&amp;description={title}</item>
+                    <item name="icon" xsi:type="string">pinterest</item>
+                    <item name="sortOrder" xsi:type="number">30</item>
+                </item>
+                <item name="bluesky" xsi:type="array">
+                    <item name="label" xsi:type="string">Bluesky</item>
+                    <item name="url" xsi:type="string">https://bsky.app/intent/compose?text={title}%20{url}</item>
+                    <item name="icon" xsi:type="string">bluesky</item>
+                    <item name="sortOrder" xsi:type="number">40</item>
+                </item>
+                <item name="threads" xsi:type="array">
+                    <item name="label" xsi:type="string">Threads</item>
+                    <item name="url" xsi:type="string">https://www.threads.com/intent/post?text={title}%20{url}</item>
+                    <item name="icon" xsi:type="string">threads</item>
+                    <item name="sortOrder" xsi:type="number">50</item>
+                </item>
+                <item name="whatsapp" xsi:type="array">
+                    <item name="label" xsi:type="string">WhatsApp</item>
+                    <item name="url" xsi:type="string">https://wa.me/?text={title}%20{url}</item>
+                    <item name="icon" xsi:type="string">whatsapp</item>
+                    <item name="sortOrder" xsi:type="number">60</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
 </config>
