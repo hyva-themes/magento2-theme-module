@@ -364,6 +364,26 @@ model**
 
 -   Nothing removed
 
+## [1.3.24] - 2026-12-11
+
+[1.3.24]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.3.23...1.3.24
+
+### Added
+
+-   Nothing Added
+
+### Changed
+
+-   **Fixed a cross-site scripting issue in the bundle radio option label**  
+    `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
+    `Bundle\Option::getSelectionTitlePrice()`. The `RadioPriceRenderer` constructor has a new `Magento\Framework\Escaper`
+    argument, so classes that extend it with their own constructor must pass it to `parent::__construct()`.
+    For more information, please refer to the [security changelog](https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label).
+
+### Removed
+
+-   Nothing Removed
+
 ## [1.3.23] - 2026-10-12
 
 [1.3.23]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.3.22...1.3.23
