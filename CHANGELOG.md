@@ -18,7 +18,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
--   Nothing Changed
+-   **Fixed a cross-site scripting issue in the bundle radio option label**  
+    `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
+    `Bundle\Option::getSelectionTitlePrice()`. The `RadioPriceRenderer` constructor has a new `Magento\Framework\Escaper`
+    argument, so classes that extend it with their own constructor must pass it to `parent::__construct()`.
+    For more information, please refer to the [security changelog](https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label).
 
 ### Removed
 
