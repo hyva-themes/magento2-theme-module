@@ -23,6 +23,9 @@
                 <method>prefetch</method>
                 <eagerness>moderate</eagerness>
             </speculation_rules>
+            <social_share>
+                <enabled>0</enabled>
+            </social_share>
         </hyva_theme_general>
         <hyva_theme_dev>
             <html_safe>
