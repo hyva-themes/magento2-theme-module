@@ -284,6 +284,26 @@ This release contains the same changes as [1.4.8].
 
 -   Nothing Removed
 
+## [1.4.12] - 2026-12-11
+
+[1.4.12]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.4.11...1.4.12
+
+### Added
+
+-   Nothing Added
+
+### Changed
+
+-   **Fixed a cross-site scripting issue in the bundle radio option label**  
+    `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
+    `Bundle\Option::getSelectionTitlePrice()`. The `RadioPriceRenderer` constructor has a new `Magento\Framework\Escaper`
+    argument, so classes that extend it with their own constructor must pass it to `parent::__construct()`.
+    For more information, please refer to the [security changelog](https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label).
+
+### Removed
+
+-   Nothing Removed
+
 ## [1.4.11] - 2026-10-12
 
 [1.4.11]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.4.10...1.4.11
@@ -619,6 +639,26 @@ model**
 ### Removed
 
 -   Nothing removed
+
+## [1.3.24] - 2026-12-11
+
+[1.3.24]: https://gitlab.hyva.io/hyva-themes/magento2-theme-module/-/compare/1.3.23...1.3.24
+
+### Added
+
+-   Nothing Added
+
+### Changed
+
+-   **Fixed a cross-site scripting issue in the bundle radio option label**  
+    `RadioPriceRenderer::getSelectionTitlePrice()` now escapes the selection product name, as core Magento does in
+    `Bundle\Option::getSelectionTitlePrice()`. The `RadioPriceRenderer` constructor has a new `Magento\Framework\Escaper`
+    argument, so classes that extend it with their own constructor must pass it to `parent::__construct()`.
+    For more information, please refer to the [security changelog](https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label).
+
+### Removed
+
+-   Nothing Removed
 
 ## [1.3.23] - 2026-10-12
 
